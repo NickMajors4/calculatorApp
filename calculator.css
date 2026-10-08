@@ -1,0 +1,40 @@
+body {
+	font-family: Arial;
+}
+
+div {
+	margin: 0;
+}
+
+p {
+	color: white;
+	background-color: #A5A5A5;
+	margin:0;
+	border-radius: 25px;
+	font-size: 30px;
+	width: 50px;
+	height: 50px;
+	margin-left: 10px;
+}
+
+.container {
+	display: flex;
+	justify-self: center;
+	justify-content: center;
+	background-color: black;
+	width: 450px;
+	
+	border-radius: 20px;
+}
+
+
+.inside-container {
+	display: flex;
+	flex-direction: column;
+	margin-top: 100px;
+}
+
+.button-rows {
+	display: flex;
+	margin-bottom: 10px;
+}
