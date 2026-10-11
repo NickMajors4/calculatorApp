@@ -2,46 +2,31 @@
 <html>
   <head> <link rel="stylesheet" href="calculator.css"></head>
   <body>
-    <div class="container">
-      <div class="numbers-dislay"></div>
-      <div class="inside-container">
-        <div class="button-rows">
-          <p class="light-grey-buttons">&larr;</p>
-          <p class="light-grey-buttons">AC</p>
-          <p class="light-grey-buttons">%</p>
-          <p class="yellow-buttons">&divide;</p>
-        </div>
-
-        <div class="button-rows">
-          <p class="dark-grey-buttons">7</p>
-          <p class="dark-grey-buttons">8</p>
-          <p class="dark-grey-buttons">9</p>
-          <p class="yellow-buttons">X</p>
-        </div>
-
-        <div class="button-rows">
-          <p class="dark-grey-buttons">4</p> 
-          <p class="dark-grey-buttons">5</p>
-          <p class="dark-grey-buttons">6</p>
-          <p class="yellow-buttons">-</p>
-        </div>
-
-        <div class="button-rows">
-          <p class="dark-grey-buttons">1</p>
-          <p class="dark-grey-buttons">2</p>
-          <p class="dark-grey-buttons">3</p>
-          <p class="yellow-buttons">+</p>
-        </div>
-
-        <div class="button-rows">
-          <p class="dark-grey-buttons">&plusmn;</p>
-          <p class="dark-grey-buttons">0</p>
-          <p class="dark-grey-buttons">.</p>
-          <p class="yellow-buttons">=</p>
-        </div>
-
+    <div id="calculator">
+      <input id="display" readonly>
+      <div id="keys">
+        <!--<button class="light-grey-buttons" onclick="showDisplay('')">&larr;</button>-->
+        <button class="light-grey-buttons clear" onclick="clearDisplay()">AC</button>
+        <button class="light-grey-buttons" onclick="showDisplay('%')">%</button>
+        <button class="yellow-buttons" onclick="showDisplay('/')">/</button>
+        <button class="dark-grey-buttons" onclick="showDisplay('7')">7</button>
+        <button class="dark-grey-buttons" onclick="showDisplay('8')">8</button>
+        <button class="dark-grey-buttons" onclick="showDisplay('9')">9</button>
+        <button class="yellow-buttons" onclick="showDisplay('*')">*</button>
+        <button class="dark-grey-buttons" onclick="showDisplay('4')">4</button> 
+        <button class="dark-grey-buttons" onclick="showDisplay('5')">5</button>
+        <button class="dark-grey-buttons" onclick="showDisplay('6')">6</button>
+        <button class="yellow-buttons minus" onclick="showDisplay('-')">-</button>
+        <button class="dark-grey-buttons" onclick="showDisplay('1')">1</button>
+        <button class="dark-grey-buttons" onclick="showDisplay('2')">2</button>
+        <button class="dark-grey-buttons" onclick="showDisplay('3')">3</button>
+        <button class="yellow-buttons plus" onclick="showDisplay('+')">+</button>
+        <!--<button class="dark-grey-buttons " >±</button>-->
+        <button class="dark-grey-buttons" onclick="showDisplay('0')">0</button>
+        <button class="dark-grey-buttons" onclick="showDisplay('.')">.</button>
+        <button class="yellow-buttons equal" onclick="calculate()">=</button>
       </div>
-     </div>
+    </div>
     <script src="calculator.js"></script>
   </body>
 </html>
